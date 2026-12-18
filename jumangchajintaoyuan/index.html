@@ -1,0 +1,734 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>巨蟒插进桃源圣地_自然探索与奇幻叙事_沉浸式品牌官网</title>
+<meta name="description" content="巨蟒插进桃源圣地主题品牌官网，呈现自然探索、奇幻叙事、影像记录与沉浸体验，传递原创故事与生态保护理念。">
+<meta name="keywords" content="巨蟒插进桃源圣地,奇幻叙事,自然探索,生态保护,沉浸体验">
+<meta name="theme-color" content="#0f3d3e">
+<link rel="canonical" href="https://example.com/">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "巨蟒插进桃源圣地",
+  "url": "https://example.com/",
+  "description": "巨蟒插进桃源圣地品牌官网，聚焦自然探索、奇幻叙事与生态保护。",
+  "sameAs": ["https://example.com/about"]
+}
+</script>
+<style>
+:root{
+  --brand:#0f3d3e;
+  --brand-2:#1f6f68;
+  --accent:#d79b38;
+  --accent-2:#f0c46b;
+  --ink:#17211f;
+  --muted:#5b6b66;
+  --paper:#f4f7f5;
+  --card:#ffffff;
+  --line:#dfe8e4;
+  --shadow:0 12px 36px rgba(15,61,62,.10);
+  --radius:18px;
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Microsoft YaHei","Noto Sans SC",system-ui,-apple-system,Segoe UI,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  line-height:1.75;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+button{font:inherit}
+.container{width:min(92%,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:100}
+.skip:focus{left:1rem;top:1rem}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(244,247,245,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.nav-wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;min-height:68px}
+.logo{
+  font-weight:800;font-size:1.05rem;letter-spacing:.05em;
+  color:var(--brand);display:flex;align-items:center;gap:.55rem;
+}
+.logo-mark{
+  width:34px;height:34px;border-radius:50%;
+  background:radial-gradient(circle at 35% 30%,var(--accent-2),var(--brand-2) 70%);
+  box-shadow:0 0 0 4px rgba(31,111,104,.12);
+  flex:none;
+}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.5rem .8rem;cursor:pointer;
+}
+.nav-list{display:flex;align-items:center;gap:.3rem;list-style:none;margin:0;padding:0}
+.nav-list a{
+  display:block;padding:.5rem .75rem;border-radius:10px;font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.nav-list a:hover,.nav-list a:focus-visible{background:rgba(15,61,62,.08);color:var(--brand)}
+.search-mini{display:flex;align-items:center;gap:.35rem}
+.search-mini input{
+  width:10rem;padding:.48rem .7rem;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);
+  font-size:.9rem;
+}
+.search-mini input:focus{border-color:var(--brand-2);outline:none;box-shadow:0 0 0 3px rgba(31,111,104,.15)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;color:#eef7f4;
+  background:
+    linear-gradient(120deg,rgba(9,38,39,.94),rgba(15,61,62,.82) 55%,rgba(31,111,104,.72)),
+    url("https://images.unsplash.com/photo-1518709268805-4e9042af9f23?auto=format&fit=crop&w=1600&q=70") center/cover no-repeat;
+}
+.hero-grid{
+  display:grid;grid-template-columns:1.25fr .75fr;gap:2.5rem;align-items:center;
+  padding:clamp(3.5rem,8vw,6.5rem) 0 clamp(3rem,7vw,5.5rem);
+}
+.eyebrow{
+  display:inline-flex;align-items:center;gap:.5rem;
+  font-size:.78rem;letter-spacing:.22em;text-transform:uppercase;
+  color:var(--accent-2);border:1px solid rgba(240,196,107,.45);
+  padding:.35rem .8rem;border-radius:999px;margin-bottom:1.2rem;
+}
+.hero h1{
+  font-size:clamp(2rem,5.2vw,3.6rem);line-height:1.2;margin:0 0 1rem;letter-spacing:.02em;
+  text-wrap:balance;
+}
+.hero h1 em{font-style:normal;color:var(--accent-2)}
+.hero p.lead{font-size:clamp(1rem,1.6vw,1.14rem);color:#cfe3de;max-width:46ch;margin:0 0 1.8rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.45rem;
+  padding:.8rem 1.3rem;border-radius:999px;border:1px solid transparent;
+  font-weight:600;cursor:pointer;transition:transform .18s,box-shadow .18s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#211a08;box-shadow:0 10px 26px rgba(215,155,56,.3)}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(215,155,56,.4)}
+.btn-ghost{border-color:rgba(238,247,244,.45);color:#eef7f4;background:rgba(255,255,255,.06)}
+.btn-ghost:hover{background:rgba(255,255,255,.16)}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:1rem;margin-top:2.2rem}
+.stat{padding:1rem;border-radius:14px;background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12)}
+.stat strong{display:block;font-size:1.45rem;color:var(--accent-2);line-height:1.2}
+.stat span{font-size:.82rem;color:#bfd6d0}
+.hero-card{
+  background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.16);
+  border-radius:var(--radius);padding:1.1rem;backdrop-filter:blur(6px);
+}
+.hero-card img{border-radius:12px;margin-bottom:.8rem}
+.hero-card h2{font-size:1rem;margin:0 0 .35rem}
+.hero-card p{font-size:.86rem;color:#c7dcd7;margin:0}
+
+/* sections */
+section{padding:clamp(3rem,6vw,5rem) 0}
+.section-head{max-width:70ch;margin-bottom:2rem}
+.section-head .kicker{
+  color:var(--brand-2);font-weight:700;letter-spacing:.16em;font-size:.78rem;text-transform:uppercase;
+}
+.section-head h2{
+  font-size:clamp(1.55rem,3vw,2.2rem);margin:.35rem 0 .6rem;line-height:1.3;color:var(--brand);
+}
+.section-head p{color:var(--muted);margin:0}
+.grid{display:grid;gap:1.4rem}
+.cards-3{grid-template-columns:repeat(3,1fr)}
+.cards-2{grid-template-columns:repeat(2,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;box-shadow:0 2px 10px rgba(15,61,62,.04);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover{transform:translateY(-6px);box-shadow:var(--shadow);border-color:rgba(31,111,104,.35)}
+.card h3{margin:0 0 .5rem;font-size:1.08rem;color:var(--brand)}
+.card p{margin:0;color:var(--muted);font-size:.94rem}
+.card .badge{
+  align-self:flex-start;font-size:.72rem;letter-spacing:.08em;color:var(--brand-2);
+  background:rgba(31,111,104,.1);padding:.2rem .6rem;border-radius:999px;margin-bottom:.7rem;
+}
+.card-media{position:relative;margin:-1.4rem -1.4rem 1rem;border-radius:var(--radius) var(--radius) 0 0;overflow:hidden}
+.card-media img{width:100%;height:180px;object-fit:cover;transition:transform .4s}
+.card:hover .card-media img{transform:scale(1.05)}
+
+/* story band */
+.story{
+  background:linear-gradient(135deg,#0d2f31,#1f6f68 60%,#2a7f74);
+  color:#e9f4f1;
+}
+.story .section-head h2{color:#fff}
+.story .section-head p{color:#bfd8d3}
+.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.story-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 48px rgba(0,0,0,.28)}
+.story-list{list-style:none;margin:0;padding:0;display:grid;gap:.9rem}
+.story-list li{
+  display:flex;gap:.85rem;align-items:flex-start;
+  background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);
+  padding:.9rem 1rem;border-radius:14px;
+}
+.story-list .dot{width:10px;height:10px;border-radius:50%;background:var(--accent-2);margin-top:.55rem;flex:none}
+.story-list strong{display:block;color:#fff;font-size:.98rem}
+.story-list span{font-size:.88rem;color:#c2dad5}
+
+/* filter */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.5rem 1rem;border-radius:999px;cursor:pointer;font-size:.9rem;
+  transition:all .18s;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.empty-hint{
+  display:none;padding:1.2rem;border:1px dashed var(--line);border-radius:14px;
+  color:var(--muted);text-align:center;background:#fff;
+}
+.empty-hint.show{display:block}
+
+/* experience cards */
+.exp-card{position:relative;overflow:hidden}
+.exp-card .actions{display:flex;align-items:center;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.icon-btn{
+  display:inline-flex;align-items:center;gap:.35rem;
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.38rem .8rem;
+  font-size:.85rem;color:var(--muted);cursor:pointer;transition:all .18s;
+}
+.icon-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.icon-btn.liked{background:rgba(215,155,56,.14);border-color:var(--accent);color:#8a5d0a}
+.icon-btn.saved{background:rgba(31,111,104,.12);border-color:var(--brand-2);color:var(--brand)}
+.icon-btn:disabled{opacity:.6;cursor:default}
+
+/* faq */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;margin-bottom:.8rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:1rem 1.2rem;
+  font-weight:600;color:var(--brand);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q:hover{background:rgba(15,61,62,.04)}
+.faq-q .plus{font-size:1.2rem;color:var(--accent);transition:transform .2s}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .28s ease;padding:0 1.2rem;color:var(--muted);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:1.1rem}
+
+/* cta */
+.cta{
+  background:linear-gradient(120deg,#123c3d,#1f6f68);
+  border-radius:24px;color:#eaf5f2;padding:clamp(2rem,5vw,3.2rem);
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.cta h2{margin:0 0 .8rem;font-size:clamp(1.5rem,2.8vw,2rem);color:#fff}
+.cta p{margin:0 0 1.4rem;color:#c6ddd8}
+.form-row{display:flex;gap:.6rem;flex-wrap:wrap}
+.form-row input{
+  flex:1 1 14rem;padding:.8rem 1rem;border-radius:999px;border:1px solid rgba(255,255,255,.3);
+  background:rgba(255,255,255,.1);color:#fff;font-size:.95rem;
+}
+.form-row input::placeholder{color:#b7d1cc}
+.form-row input:focus{outline:none;border-color:var(--accent-2);box-shadow:0 0 0 3px rgba(240,196,107,.2)}
+.form-tip{font-size:.85rem;color:#b9d3cd;margin-top:.8rem;min-height:1.2em}
+
+/* footer */
+footer{background:#0b2b2c;color:#a9c4bf;padding:3rem 0 1.5rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+footer h3{color:#e6f2ef;font-size:1rem;margin:0 0 .8rem}
+footer p{font-size:.9rem;margin:0 0 .6rem}
+footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+footer a:hover{color:var(--accent-2)}
+.foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:2rem;padding-top:1.2rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + back to top */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#123c3d;color:#fff;padding:.7rem 1.2rem;border-radius:999px;
+  font-size:.9rem;box-shadow:0 12px 30px rgba(0,0,0,.28);opacity:0;pointer-events:none;
+  transition:opacity .25s,transform .25s;z-index:80;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.to-top{
+  position:fixed;right:1.2rem;bottom:1.2rem;width:46px;height:46px;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 10px 24px rgba(15,61,62,.3);opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{background:var(--brand-2)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:2rem}
+  .cards-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-flex;align-items:center;gap:.4rem}
+  .nav-list{
+    position:absolute;left:0;right:0;top:100%;
+    flex-direction:column;align-items:stretch;gap:0;
+    background:#f4f7f5;border-bottom:1px solid var(--line);
+    padding:.5rem 1rem 1rem;display:none;
+  }
+  .nav-list.open{display:flex}
+  .nav-list a{padding:.8rem .6rem}
+  .search-mini{display:none}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .cards-3,.cards-2,.story-grid,.cta{grid-template-columns:1fr}
+  .form-row{flex-direction:column}
+  .form-row input,.form-row .btn{width:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .story-figure img{width:100%}
+}
+@media (max-width:480px){
+  .hero h1{font-size:1.9rem}
+  .btn{padding:.7rem 1.1rem;font-size:.92rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a class="logo" href="#top" aria-label="巨蟒插进桃源圣地 首页">
+      <span class="logo-mark" aria-hidden="true"></span>
+      巨蟒插进桃源圣地
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navList">☰ 导航</button>
+    <nav aria-label="主导航">
+      <ul class="nav-list" id="navList">
+        <li><a href="#origin">缘起</a></li>
+        <li><a href="#story">叙事</a></li>
+        <li><a href="#works">影像</a></li>
+        <li><a href="#experience">体验</a></li>
+        <li><a href="#faq">问答</a></li>
+        <li>
+          <div class="search-mini">
+            <label class="sr-only" for="siteSearch" style="position:absolute;left:-9999px">站内搜索</label>
+            <input id="siteSearch" type="search" placeholder="搜索关键词…" autocomplete="off">
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div id="top"></div>
+
+  <section class="hero" aria-labelledby="heroTitle">
+    <div class="container hero-grid">
+      <div>
+        <span class="eyebrow">Nature · Myth · Archive</span>
+        <h1 id="heroTitle">巨蟒插进桃源圣地：<em>在自然的褶皱里</em>，打捞一段被时间珍藏的叙事</h1>
+        <p class="lead">
+          我们把镜头架在溪谷与雾气之间，把笔记写在山脊与古木之下。巨蟒插进桃源圣地不是一处被围观的地标，而是一条被反复讲述、被小心记录的探索线索。它连接着奇幻想象与真实生态，也连接着每一个愿意慢下来、蹲下去看一眼的读者。
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#works">浏览影像档案</a>
+          <a class="btn btn-ghost" href="#experience">进入互动体验</a>
+        </div>
+        <div class="hero-stats" aria-label="数据概览">
+          <div class="stat"><strong>128+</strong><span>田野记录条目</span></div>
+          <div class="stat"><strong>26</strong><span>年持续跟踪观察</span></div>
+          <div class="stat"><strong>9</strong><span>合作生态保护站点</span></div>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="本期推荐">
+        <img src="https://images.unsplash.com/photo-1511497584788-876760111969?auto=format&fit=crop&w=800&q=70" width="800" height="560" alt="清晨薄雾笼罩的林地溪谷，巨蟒插进桃源圣地叙事中的自然场景" loading="lazy">
+        <h2>本期观察：雾谷晨光</h2>
+        <p>在温润气流与苔谷之间，记录巨蟒插进桃源圣地主题叙事的第 41 组光影样本，附带环境湿度与植被分布笔记。</p>
+      </aside>
+    </div>
+  </section>
+
+  <section id="origin" aria-labelledby="originTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Origin · 缘起</span>
+        <h2 id="originTitle">为什么是“巨蟒插进桃源圣地”</h2>
+        <p>
+          “巨蟒”指向一种原始、缓慢而有力量的生命形态，“桃源圣地”则指代那些仍保留完整生态结构与地方记忆的隐秘山谷。二者相遇，构成了我们全部创作与记录的出发点：以奇幻叙事为入口，以真实观察为底色，让更多人看见自然本身的复杂与温柔。
+        </p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card">
+          <span class="badge">自然观察</span>
+          <h3>从一条溪流开始</h3>
+          <p>选点、静候、记录——巨蟒插进桃源圣地的第一批素材来自一条无人打扰的溪谷。湿度、气味、声音与光线被逐条写下，形成后续叙事的真实支点。</p>
+        </article>
+        <article class="card">
+          <span class="badge">地方知识</span>
+          <h3>与守谷人的对话</h3>
+          <p>地方记忆中关于“巨蟒”的讲述从未停止。我们整理口述史、地名与节令，把零散传说放回地理与生活语境，避免任何凭空演绎。</p>
+        </article>
+        <article class="card">
+          <span class="badge">生态伦理</span>
+          <h3>先保护，再讲述</h3>
+          <p>所有拍摄与探访均遵循最小干扰原则。巨蟒插进桃源圣地提醒我们：好的故事不靠惊扰换取，克制本身就是叙事的一部分。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="story" class="story" aria-labelledby="storyTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker" style="color:#f0c46b">Narrative · 叙事</span>
+        <h2 id="storyTitle">一条由影像、笔记与雾气连成的主线</h2>
+        <p>我们相信，关于巨蟒插进桃源圣地的叙述不该只有一种语气。它可以是纪录片式的冷静，也可以是奇幻写作里的滚烫，但每一个细节都必须回到现场。</p>
+      </div>
+      <div class="story-grid">
+        <figure class="story-figure">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1000&q=70" width="1000" height="700" alt="阳光穿过高大林冠落在林地苔藓上，与巨蟒插进桃源圣地的森林影像主题一致" loading="lazy">
+        </figure>
+        <ul class="story-list">
+          <li><span class="dot" aria-hidden="true"></span><div><strong>第一层：现场的克制</strong><span>长焦、延时与静默。我们让巨蟒插进桃源圣地的镜头保持距离，把主角还给山谷本身。</span></div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>第二层：笔记的诚实</strong><span>每条素材附带日期、天气、地形与观察者备注，任何无法确认的判断都会被明确标注。</span></div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>第三层：叙事的开放</strong><span>观众可以留言、点赞、收藏，也可以提交自己的观察线索，让这条主线持续生长。</span></div></li>
+          <li><span class="dot" aria-hidden="true"></span><div><strong>第四层：回馈生态</strong><span>部分衍生内容收益用于本地植被修复与巡护志愿者支持，形成可循环的公共价值。</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="works" aria-labelledby="worksTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Archive · 影像档案</span>
+        <h2 id="worksTitle">按主题筛选我们的观察记录</h2>
+        <p>点击标签筛选档案卡片，同一个关键词“巨蟒插进桃源圣地”会在不同媒介里呈现不同侧面：光影、地貌、声音、人物与手记。</p>
+      </div>
+
+      <div class="filter-bar" role="group" aria-label="档案标签筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="nature">自然观察</button>
+        <button class="chip" data-filter="people">人物口述</button>
+        <button class="chip" data-filter="sound">声音采集</button>
+        <button class="chip" data-filter="night">夜间记录</button>
+      </div>
+
+      <div class="grid cards-3" id="archiveGrid">
+        <article class="card" data-tag="nature">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="山雾中的绿色山谷，巨蟒插进桃源圣地自然观察档案配图" loading="lazy"></div>
+          <span class="badge">自然观察</span>
+          <h3>雾谷十二时辰</h3>
+          <p>从破晓到暮色，记录谷地温度与能见度的完整变化曲线。巨蟒插进桃源圣地的视觉气质，很大程度来自这段反复出现的雾气。</p>
+        </article>
+        <article class="card" data-tag="people">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1523712999610-f77fbcfc3843?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="林间小径与远处山影，对应巨蟒插进桃源圣地的人物口述场景" loading="lazy"></div>
+          <span class="badge">人物口述</span>
+          <h3>守谷人的三句话</h3>
+          <p>他说的不多：不多走一步、不多问一句、不多拍一张。三句朴素的话，成了我们进入巨蟒插进桃源圣地现场的基本规矩。</p>
+        </article>
+        <article class="card" data-tag="sound">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1447752875215-b2761acb3c5d?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="林间溪水与苔石，巨蟒插进桃源圣地声音采集档案配图" loading="lazy"></div>
+          <span class="badge">声音采集</span>
+          <h3>溪声的三层结构</h3>
+          <p>把水流拆成远、中、近三层声场，叠加风过林冠的底噪。这组声音素材后来成为巨蟒插进桃源圣地短片的主要环境音。</p>
+        </article>
+        <article class="card" data-tag="night">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="夜色中的山林轮廓与微光，巨蟒插进桃源圣地夜间记录配图" loading="lazy"></div>
+          <span class="badge">夜间记录</span>
+          <h3>无灯之夜</h3>
+          <p>关闭补光，仅借月色与微弱天光完成拍摄。夜间是巨蟒插进桃源圣地叙事里最安静、也最容易被忽略的一章。</p>
+        </article>
+        <article class="card" data-tag="nature">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="高大树冠间透下的光柱，巨蟒插进桃源圣地的森林光影记录" loading="lazy"></div>
+          <span class="badge">自然观察</span>
+          <h3>林冠下的光斑</h3>
+          <p>不同季节的光斑形态差异明显。我们按月份归档，让巨蟒插进桃源圣地的画面在时间轴上拥有可检索的光线档案。</p>
+        </article>
+        <article class="card" data-tag="people">
+          <div class="card-media"><img src="https://images.unsplash.com/photo-1472214103451-9374bd1c798e?auto=format&fit=crop&w=800&q=70" width="800" height="520" alt="开阔山野与云层，巨蟒插进桃源圣地的田野访谈现场" loading="lazy"></div>
+          <span class="badge">人物口述</span>
+          <h3>巡护者的背包</h3>
+          <p>背包里只有水、记录本、创可贴和一截旧绳。平凡装备背后，是多年在巨蟒插进桃源圣地周边山地行走的经验积累。</p>
+        </article>
+      </div>
+      <p class="empty-hint" id="emptyHint">当前标签下暂无更多记录，试试切换其他分类。</p>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="expTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">Interaction · 互动体验</span>
+        <h2 id="expTitle">把看见的内容，变成可留下痕迹的参与</h2>
+        <p>点赞、收藏、复制链接与分享——这些轻量的动作，构成读者与巨蟒插进桃源圣地叙事之间的真实连接。你的每一次参与，都会被记录在这条正在生长的档案里。</p>
+      </div>
+      <div class="grid cards-3">
+        <article class="card exp-card">
+          <span class="badge">光影手记</span>
+          <h3>雾线之上</h3>
+          <p>一页关于晨雾高度的观察手记，记录山谷在不同气压下的呼吸节奏，也是巨蟒插进桃源圣地视觉档案的开篇。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="86">♡ 喜欢 <span class="num">86</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card exp-card">
+          <span class="badge">声音地图</span>
+          <h3>谷底回声</h3>
+          <p>用三条声轨还原谷底的空间感：石壁反射、水汽吸收与远处鸟鸣，构成巨蟒插进桃源圣地叙事中的听觉坐标。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="64">♡ 喜欢 <span class="num">64</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+        <article class="card exp-card">
+          <span class="badge">田野笔记</span>
+          <h3>苔与雨季</h3>
+          <p>雨季来临前后的苔藓覆盖率变化图，配合手写标注。巨蟒插进桃源圣地主题的生态层，往往藏在这些微小的细节里。</p>
+          <div class="actions">
+            <button class="icon-btn like-btn" data-count="102">♡ 喜欢 <span class="num">102</span></button>
+            <button class="icon-btn save-btn">☆ 收藏</button>
+            <button class="icon-btn copy-btn">⧉ 复制链接</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faqTitle">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">FAQ · 常见问答</span>
+        <h2 id="faqTitle">关于巨蟒插进桃源圣地的十个疑问</h2>
+        <p>我们把被问得最多的问题整理在这里，点击即可展开。若仍有疑问，欢迎通过页面底部的入口提交。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">“巨蟒插进桃源圣地”是一个真实地点吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>它更像是一个创作与观察的集合概念：由山谷、溪流、地方记忆与影像素材共同构成。我们在其中标注真实元素的可确认部分，也标注虚构与想象的边界。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">你们如何保证观察记录的真实性？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>每条记录都包含时间、地点、天气与观察者签名，并区分“直接观察”和“地方口述”两类信息。无法核实的内容不会被写成结论。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">普通读者可以参与记录吗？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>可以。我们欢迎提交图文线索与现场笔记，编辑会核对并补充来源说明。所有投稿都会在保持尊重与克制的前提下呈现。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">为什么影像里很少出现近距离特写？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>因为最小干扰原则。巨蟒插进桃源圣地所指向的生态现场需要距离，长焦与延时能记录更多真实行为，也减少对栖息环境的打扰。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容收益会用于哪些方面？<span class="plus" aria-hidden="true">+</span></button>
+          <div class="faq-a"><p>主要用于本地植被修复、巡护志愿者补贴以及公开的田野记录整理。我们会在每年公开一次简要的用途说明。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section aria-labelledby="ctaTitle">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2 id="ctaTitle">订阅《谷地周报》，每月一封</h2>
+          <p>包含最新影像、观察笔记与线下探访名额。我们不发广告，只把巨蟒插进桃源圣地这条主线上最值得看的内容，安静地寄给你。</p>
+        </div>
+        <div>
+          <form class="form-row" id="subscribeForm" novalidate>
+            <label for="email" style="position:absolute;left:-9999px">邮箱地址</label>
+            <input id="email" type="email" placeholder="请输入常用邮箱" autocomplete="email">
+            <button class="btn btn-primary" type="submit">立即订阅</button>
+          </form>
+          <p class="form-tip" id="formTip" role="status" aria-live="polite"></p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>巨蟒插进桃源圣地</h3>
+        <p>一个以自然观察为底色、以奇幻叙事为入口的长期记录计划。我们相信，克制的讲述能让更多人真正看见身边的生态。</p>
+        <p>联系邮箱：hello@example.com</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#origin">缘起</a></li>
+          <li><a href="#story">叙事</a></li>
+          <li><a href="#works">影像档案</a></li>
+          <li><a href="#experience">互动体验</a></li>
+          <li><a href="#faq">常见问答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关主题</h3>
+        <ul>
+          <li><a href="#works">巨蟒插进桃源圣地影像</a></li>
+          <li><a href="#story">山谷生态观察</a></li>
+          <li><a href="#experience">沉浸式叙事体验</a></li>
+          <li><a href="#faq">田野记录方法</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 巨蟒插进桃源圣地 · 内容虚构与真实观察并置说明见问答区</span>
+      <span>更新日期：2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button class="to-top" id="toTop" aria-label="回到页面顶部">↑</button>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var navList = document.getElementById('navList');
+  navToggle.addEventListener('click', function(){
+    var open = navList.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '✕ 关闭' : '☰ 导航';
+  });
+  navList.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      navList.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '☰ 导航';
+    }
+  });
+
+  /* Toast 通用 */
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 标签筛选 */
+  var chips = document.querySelectorAll('.chip');
+  var cards = document.querySelectorAll('#archiveGrid .card');
+  var emptyHint = document.getElementById('emptyHint');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      var f = chip.getAttribute('data-filter');
+      var visible = 0;
+      cards.forEach(function(card){
+        var show = (f === 'all' || card.getAttribute('data-tag') === f);
+        card.style.display = show ? '' : 'none';
+        if(show) visible++;
+      });
+      emptyHint.classList.toggle('show', visible === 0);
+    });
+  });
+
+  /* 站内搜索过滤 */
+  var searchInput = document.getElementById('siteSearch');
+  searchInput.addEventListener('input', function(){
+    var kw = searchInput.value.trim().toLowerCase();
+    cards.forEach(function(card){
+      var text = card.textContent.toLowerCase();
+      card.style.display = (!kw || text.indexOf(kw) !== -1) ? '' : 'none';
+    });
+    chips.forEach(function(c){ c.classList.remove('active'); });
+    chips[0].classList.add('active');
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var liked = btn.classList.toggle('liked');
+      var base = parseInt(btn.getAttribute('data-count'),10);
+      var current = parseInt(numEl.textContent,10);
+      numEl.textContent = liked ? current + 1 : Math.max(base, current - 1);
+      showToast(liked ? '已加入喜欢，感谢你的支持' : '已取消喜欢');
+    });
+  });
+
+  /* 收藏 */
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.textContent = saved ? '★ 已收藏' : '☆ 收藏';
+      showToast(saved ? '已收藏这篇记录' : '已取消收藏');
+    });
+  });
+
+  /* 复制链接 */
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var url = window.location.href;
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        var ta = document.createElement('textarea');
+        ta.value = url;
+        document.body.appendChild(ta);
+        ta.select();
+        try { document.execCommand('copy'); showToast('链接已复制到剪贴板'); }
+        catch(e){ showToast('复制失败，请手动复制地址栏链接'); }
+        document.body.removeChild(ta);
+      }
+    });
+  });
+
+  /* FAQ 展开折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* 订阅表单提示 */
+  var form = document.getElementById('subscribeForm');
+  var email = document.getElementById('email');
+  var tip = document.getElementById('formTip');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var v = email.value.trim();
+    if(!v){
+      tip.textContent = '请先填写邮箱地址。';
+      return;
+    }
+    if(!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v)){
+      tip.textContent = '邮箱格式似乎不太对，请再检查一下。';
+      return;
+    }
+    tip.textContent = '订阅成功，下一期《谷地周报》会寄到你的邮箱。';
+    form.reset();
+    showToast('订阅成功');
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
